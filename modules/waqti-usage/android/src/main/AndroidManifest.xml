@@ -1,0 +1,14 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+  <!-- Special app-op access required to read Android usage statistics.
+       The user grants this manually in Settings > Usage access. -->
+  <uses-permission android:name="android.permission.PACKAGE_USAGE_STATS" />
+
+  <!-- Waqti only needs visibility of apps that can be launched by the user.
+       This avoids requesting broad QUERY_ALL_PACKAGES access. -->
+  <queries>
+    <intent>
+      <action android:name="android.intent.action.MAIN" />
+      <category android:name="android.intent.category.LAUNCHER" />
+    </intent>
+  </queries>
+</manifest>
