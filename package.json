@@ -1,12 +1,13 @@
 {
   "name": "waqti",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "scripts": {
     "android": "expo run:android",
     "start": "expo start --dev-client",
     "typecheck": "tsc --noEmit",
-    "doctor": "expo-doctor"
+    "doctor": "expo-doctor",
+    "test": "node tests/time.cjs && node tests/selection.cjs"
   },
   "dependencies": {
     "@react-native-async-storage/async-storage": "2.2.0",
